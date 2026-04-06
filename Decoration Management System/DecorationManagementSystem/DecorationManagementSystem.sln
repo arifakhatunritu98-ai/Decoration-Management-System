@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37027.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DecorationManagementSystem", "DecorationManagementSystem\DecorationManagementSystem.csproj", "{5571D78C-0CDE-44EC-B6AA-5621B6E6EC4F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5571D78C-0CDE-44EC-B6AA-5621B6E6EC4F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5571D78C-0CDE-44EC-B6AA-5621B6E6EC4F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5571D78C-0CDE-44EC-B6AA-5621B6E6EC4F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5571D78C-0CDE-44EC-B6AA-5621B6E6EC4F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CF1550F6-9149-4A5B-BE1B-E60AB09E78D8}
+	EndGlobalSection
+EndGlobal
